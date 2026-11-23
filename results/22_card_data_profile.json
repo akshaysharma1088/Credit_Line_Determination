@@ -1,0 +1,90 @@
+{
+  "n": 30000,
+  "default_rate": 0.2212,
+  "sex": {
+    "female": 0.6037333333333333,
+    "male": 0.39626666666666666
+  },
+  "default_by_sex": {
+    "female": 0.20776280918727916,
+    "male": 0.2416722745625841
+  },
+  "age": {
+    "min": 21,
+    "median": 34.0,
+    "max": 79
+  },
+  "age_bands": {
+    "21-29": 0.3206,
+    "30-39": 0.3746,
+    "40-49": 0.21546666666666667,
+    "50-59": 0.07803333333333333,
+    "60+": 0.0113
+  },
+  "default_by_age_band": {
+    "21-29": 0.22842586816385943,
+    "30-39": 0.20252714006050898,
+    "40-49": 0.2297339108910891,
+    "50-59": 0.24861170439982913,
+    "60+": 0.2831858407079646
+  },
+  "education_codes": {
+    "0": 0.00046666666666666666,
+    "1": 0.35283333333333333,
+    "2": 0.4676666666666667,
+    "3": 0.1639,
+    "4": 0.0041,
+    "5": 0.009333333333333334,
+    "6": 0.0017
+  },
+  "marriage_codes": {
+    "0": 0.0018,
+    "1": 0.4553,
+    "2": 0.5321333333333333,
+    "3": 0.010766666666666667
+  },
+  "limit_quantiles": {
+    "0.05": 20000.0,
+    "0.25": 50000.0,
+    "0.5": 140000.0,
+    "0.75": 240000.0,
+    "0.95": 430000.0
+  },
+  "utilization_last_month_median": 0.31399385714285716,
+  "share_negative_bill": 0.019666666666666666,
+  "share_delinquent_last_month": 0.22726666666666667,
+  "share_undocumented_education_codes": 0.0115,
+  "share_undocumented_marriage_code": 0.0018,
+  "missing_values": 0,
+  "n_model_inputs": 28,
+  "model_inputs": [
+    "limit",
+    "edu_1",
+    "edu_2",
+    "edu_3",
+    "PAY_0",
+    "PAY_2",
+    "PAY_3",
+    "PAY_4",
+    "PAY_5",
+    "PAY_6",
+    "BILL_AMT1",
+    "BILL_AMT2",
+    "BILL_AMT3",
+    "BILL_AMT4",
+    "BILL_AMT5",
+    "BILL_AMT6",
+    "PAY_AMT1",
+    "PAY_AMT2",
+    "PAY_AMT3",
+    "PAY_AMT4",
+    "PAY_AMT5",
+    "PAY_AMT6",
+    "util_last",
+    "util_mean",
+    "util_slope",
+    "pay_ratio_mean",
+    "max_delay",
+    "months_late"
+  ]
+}

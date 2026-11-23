@@ -60,7 +60,7 @@ bash scripts/get_card_data.sh        # UCI Default of Credit Card Clients (30,00
 python run_all.py --robustness       # about one hour on 2 cores
 ```
 
-`src/cli/robustness.py`, `src/cli/card.py` and `src/cli/alternatives.py` write `results/10_` to `results/17_` and draw Figs. 6 and 7:
+`src/cli/robustness.py`, `src/cli/card.py` and `src/cli/alternatives.py` and `src/cli/extensions.py` write `results/10_` to `results/22_` and draw Figs. 6 and 7:
 
 | File | Content |
 |---|---|
@@ -72,6 +72,11 @@ python run_all.py --robustness       # about one hour on 2 cores
 | `15_external_repeated_splits.json` | 30 repeated stratified splits of `credit_data` |
 | `16_card_data.json` | Full single-period pipeline on real credit-card accounts, 30 splits, sex and age as protected attributes, plus group-blind alternatives |
 | `17_group_blind_synthetic.json` | Group-blind alternatives on the synthetic portfolio: feature removal, logistic model, and the fairness-regularized model |
+| `18_fairness_interventions.json` | Equal approval, equal opportunity and equal false-positive-rate thresholds under the same loss budget: access, risk exposure and profit by group |
+| `19_intersectional_card.json` | Sex x age subgroups on the card accounts under thresholds for one or both attributes |
+| `20_band_calibration_by_group.json` | Calibration by group in the PD band around the decision threshold |
+| `21_drawdown_sensitivity.json` | Synthetic study with exposure that rises with true risk |
+| `22_card_data_profile.json` | Composition and preprocessing summary of the card data |
 
 Over 30 seeds: AUC difference (XGBoost minus logistic) 0.016 (95% range 0.012 to 0.019); parity gap 0.113 to 0.009 under the same expected-loss budget at a mean profit cost of 1.2% (-3.5% to +1.5%). Closing the gap by expanding access raises profit by 4.7% but uses 13.3% more expected loss. On the real card accounts XGBoost leads logistic regression by 0.025 AUC, and the parity gap falls from 0.047 to 0.017 (sex) at a profit change of -0.4%. Group-blind alternatives: feature removal closes little of the gap; a fairness-regularized model with one threshold (`src/cli/alternatives.py`) closes most of it on the card accounts and costs 9.2% of profit to do so on the synthetic portfolio.
 

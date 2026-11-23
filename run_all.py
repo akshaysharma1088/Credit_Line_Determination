@@ -18,5 +18,7 @@ if __name__ == "__main__":
         if (Path(__file__).parent / "data" / "uci_credit_card.csv").exists():
             from cli import card
             card.main()
+            from cli import extensions
+            extensions.main()
         else:
             print("data/uci_credit_card.csv missing: run scripts/get_card_data.sh for the card-account replication")
